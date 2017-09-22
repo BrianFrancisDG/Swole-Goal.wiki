@@ -17,5 +17,9 @@ Front-End Developer and Forms Master
 
 ### Valencia 
 Front-End Developer and Ruler of (Queen's) Landing Page
-Joe: Back-End Developer
-Tyler: Back-End Developer
+
+
+Joe: Back-End Developer : Responsibilities involve handling all inputs handed over by the controller (age, weight, height, etc etc...) and formulating an algorithm which will generate a detailed paragraph full of useful tips tailored to that specific user. Will also need to pass this generated paragraph back into the controller.
+
+Tyler: Back-End Developer : Responsibilities involve crafting helper methods to support the primary algorithm, researching for accurate information (fitness aspect), and developing the back-end for our Nutrition and Fitness wiki pages.
+
