@@ -1,14 +1,14 @@
 ## What is Swole Goal?    
-    Our software aims to help out anyone who has an idea about where they want to get their body, but isn’t very educated on how to there. As a user, I provide the website with my height, weight, age, sex, etc. into the program. I will then receive a detailed paragraph tailored to me chock-full of useful information (primarily relating to fitness and nutrition habits). 
+Our software aims to help out anyone who has an idea about where they want to get their body, but isn’t very educated on how to there. As a user, I provide the website with my height, weight, age, sex, etc. into the program. I will then receive a detailed paragraph tailored to me chock-full of useful information (primarily relating to fitness and nutrition habits). 
 
 
 ## What Can You Expect In the Future? 
 ### Game Time!
 Achieving your fitness goal is now just like playing a game. Level up and earn tokens by completing your daily workouts or hitting a weight goal. Fitness accomplishments have never felt more rewarding.
 ### More Accessible!
-    Swole Goal is now more accessible than ever, as a phone app you can bring your new favorite fitness friend on the go with you wherever whenever!
+Swole Goal is now more accessible than ever, as a phone app you can bring your new favorite fitness friend on the go with you wherever whenever!
 ### Share Your Progress!
-    Share your progress with the world! As user, you can share your journey with friends and family by posting anything from videos, recipes, and guides. Become part of the Swole Goal Family and find many new #swolemates.
+Share your progress with the world! As user, you can share your journey with friends and family by posting anything from videos, recipes, and guides. Become part of the Swole Goal Family and find many new #swolemates.
 
 Meet the Team:
 Brian: Front-End Developer
