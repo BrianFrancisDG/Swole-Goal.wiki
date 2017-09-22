@@ -12,6 +12,7 @@ Share your progress with the world! As user, you can share your journey with fri
 
 ## Meet the Team
 ### Brian
+![](https://avatars3.githubusercontent.com/u/24644293?v=4&s=460)
 Front-End Developer and Forms Master
 
 ### Valencia 
