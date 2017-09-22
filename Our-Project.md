@@ -4,7 +4,7 @@
 
 ## What Can You Expect In the Future? 
 ### Game Time!
-    Achieving your fitness goal is now just like playing a game. Level up and earn tokens by completing your daily workouts or hitting a weight goal. Fitness accomplishments have never felt more rewarding.
+Achieving your fitness goal is now just like playing a game. Level up and earn tokens by completing your daily workouts or hitting a weight goal. Fitness accomplishments have never felt more rewarding.
 ### More Accessible!
     Swole Goal is now more accessible than ever, as a phone app you can bring your new favorite fitness friend on the go with you wherever whenever!
 ### Share Your Progress!
