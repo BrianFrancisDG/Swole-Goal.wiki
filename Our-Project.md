@@ -12,14 +12,17 @@ Share your progress with the world! As user, you can share your journey with fri
 
 ## Meet the Team
 ### Brian
-![](https://avatars3.githubusercontent.com/u/24644293?v=4&s=460)
 Front-End Developer and Forms Master
 
 ### Valencia 
 Front-End Developer and Ruler of (Queen's) Landing Page
 
 
-Joe: Back-End Developer : Responsibilities involve handling all inputs handed over by the controller (age, weight, height, etc etc...) and formulating an algorithm which will generate a detailed paragraph full of useful tips tailored to that specific user. Will also need to pass this generated paragraph back into the controller.
+### Joe
+Back-End Developer  
+Responsibilities involve handling all inputs handed over by the controller (age, weight, height, etc etc...) and formulating an algorithm which will generate a detailed paragraph full of useful tips tailored to that specific user. Will also need to pass this generated paragraph back into the controller.
 
-Tyler: Back-End Developer : Responsibilities involve crafting helper methods to support the primary algorithm, researching for accurate information (fitness aspect), and developing the back-end for our Nutrition and Fitness wiki pages.
+### Tyler
+Back-End Developer  
+Responsibilities involve crafting helper methods to support the primary algorithm, researching for accurate information (fitness aspect), and developing the back-end for our Nutrition and Fitness wiki pages.
 
