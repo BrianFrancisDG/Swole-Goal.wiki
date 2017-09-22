@@ -14,7 +14,7 @@ Share your progress with the world! As user, you can share your journey with fri
 
 ### Valencia 
 Front-End Developer and Ruler of (Queen's) Landing Page  
-Swole Goal Home Page is the working of Val alongside with the Nutrition wiki page. In addition to that, Val contributes to the research towards nutrition.
+Swole Goal Home Page is the working of Val alongside with the Nutrition wiki page and more. In addition to that, Val contributes to the research towards nutrition information that we provide to you.
 
 
 ### Brian
