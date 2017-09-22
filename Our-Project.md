@@ -10,8 +10,11 @@ Swole Goal is now more accessible than ever, as a phone app you can bring your n
 ### Share Your Progress!
 Share your progress with the world! As user, you can share your journey with friends and family by posting anything from videos, recipes, and guides. Become part of the Swole Goal Family and find many new #swolemates.
 
-Meet the Team:
-Brian: Front-End Developer
-Valencia: Front-End Developer
+## Meet the Team
+### Brian
+Front-End Developer and Forms Master
+
+### Valencia 
+Front-End Developer and Ruler of (Queen's) Landing Page
 Joe: Back-End Developer
 Tyler: Back-End Developer
