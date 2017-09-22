@@ -11,11 +11,15 @@ Swole Goal is now more accessible than ever, as a phone app you can bring your n
 Share your progress with the world! As user, you can share your journey with friends and family by posting anything from videos, recipes, and guides. Become part of the Swole Goal Family and find many new #swolemates.
 
 ## Meet the Team
-### Brian
-Front-End Developer and Forms Master
 
 ### Valencia 
-Front-End Developer and Ruler of (Queen's) Landing Page
+Front-End Developer and Ruler of (Queen's) Landing Page  
+Swole Goal Home Page is the working of Val alongside with the Nutrition wiki page. In addition to that, Val contributes to the research towards nutrition.
+
+
+### Brian
+Front-End Developer and Forms Master  
+Once you choose to start your journey into greater fitness and health is where Brian's work comes in, he built the form where you enter all your data! Much of what else you see on the website is Brian's work too.
 
 
 ### Joe
