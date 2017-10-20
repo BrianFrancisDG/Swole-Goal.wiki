@@ -38,7 +38,9 @@ Click on the **Get started** button and enjoy our app!
 ## Creating a branch
 Go the issue assigned to you. Read through the issue. 
 
-Follow the naming scheme we provided for you. It's usually "HW-Issue-Fix-"issue number"".
+Make a **branch off Develop** (PLEASE!)
+
+Follow the naming scheme we provided for you. It's usually **"HW-Issue-Fix-{issue number}".**
 
 That way when you finally finish your task, we know what issue your code is addressing.  
 
