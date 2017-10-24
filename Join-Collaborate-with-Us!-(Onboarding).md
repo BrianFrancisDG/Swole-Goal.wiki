@@ -22,7 +22,7 @@
  
  ### Step 2:
  
- Clone our repo @ <https://github.com/BrianFrancisDG/Swole-Goal>
+ Fork our repo @ <https://github.com/BrianFrancisDG/Swole-Goal>
  
 ### Step 3:
  Open our project in Visual Studio and run it. 
