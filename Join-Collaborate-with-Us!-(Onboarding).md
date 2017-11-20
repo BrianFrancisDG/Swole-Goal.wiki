@@ -3,6 +3,8 @@
  Welcome to SWOLE GOAL. A powerful tool to help you achieve all of your health and fitness goals. Fill out our questionnaire and our 
 **"swoley algorithm"** will generate tailored workout plan, as well as a personalized diet outline full of healthy food that maintains great taste.
 
+Visit us at <http://swolegoals.azurewebsites.net/>
+
 ## Getting Started
  
  These instructions will get you a copy of the project up and running on your local machine.
